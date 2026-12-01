@@ -1693,5 +1693,25 @@
         "texto": "Os chassis, o conserto e como agendar: https://modomaquina.com.br/artigos/recall-toyota-hilux-srx-gr-s-conquest-2022-2023-santo-antonio"
       }
     ]
+  },
+  {
+    "id": "2026-12-01-geely-ex5-tri-flex",
+    "publicar_em": "2026-12-01T13:30:00-03:00",
+    "posts": [
+      {
+        "texto": "O Geely EX5 EM-i virou flex e nacional: a versão Tri-Flex sai da fábrica da Renault no Paraná e roda com eletricidade, etanol ou gasolina. São 262 cv, até 111 km só na bateria (Inmetro) e preço de R$ 194.990 a R$ 239.990, pelo site da Geely.\n\nEX5 Tri-Flex ou Song Pro?",
+        "midias": [
+          "https://modomaquina.com.br/media/carrossel/geely-ex5-tri-flex/1.jpg",
+          "https://modomaquina.com.br/media/carrossel/geely-ex5-tri-flex/2.jpg",
+          "https://modomaquina.com.br/media/carrossel/geely-ex5-tri-flex/3.jpg",
+          "https://modomaquina.com.br/media/carrossel/geely-ex5-tri-flex/4.jpg",
+          "https://modomaquina.com.br/media/carrossel/geely-ex5-tri-flex/5.jpg",
+          "https://modomaquina.com.br/media/carrossel/geely-ex5-tri-flex/6.jpg"
+        ]
+      },
+      {
+        "texto": "Ficha, versões, consumo e o que mudou pra aceitar etanol: https://modomaquina.com.br/artigos/geely-ex5-em-i-tri-flex-nacional-hibrido-plug-in-flex-preco-194-mil"
+      }
+    ]
   }
 ]
