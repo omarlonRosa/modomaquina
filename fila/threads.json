@@ -1873,5 +1873,25 @@
         "texto": "O que a Toyota confirmou e o que a imprensa diz sobre a versão brasileira: https://modomaquina.com.br/artigos/nova-toyota-hilux-9-geracao-producao-argentina-zarate-brasil"
       }
     ]
+  },
+  {
+    "id": "2026-12-05-dodge-nascar",
+    "publicar_em": "2026-12-05T15:05:00-03:00",
+    "posts": [
+      {
+        "texto": "A Dodge voltou pra NASCAR 🏁 O Charger SRT da Cup Series de 2027 foi revelado na sexta, 4/12, na Flórida. É a 1ª vez da marca desde 2012, quando saiu campeã com Keselowski.\n\nSó 2 carros, da Kaulig, com Allmendinger e Ty Dillon. Ganha corrida já no 1º ano?",
+        "midias": [
+          "https://modomaquina.com.br/media/carrossel/dodge-nascar/1.jpg",
+          "https://modomaquina.com.br/media/carrossel/dodge-nascar/2.jpg",
+          "https://modomaquina.com.br/media/carrossel/dodge-nascar/3.jpg",
+          "https://modomaquina.com.br/media/carrossel/dodge-nascar/4.jpg",
+          "https://modomaquina.com.br/media/carrossel/dodge-nascar/5.jpg",
+          "https://modomaquina.com.br/media/carrossel/dodge-nascar/6.jpg"
+        ]
+      },
+      {
+        "texto": "Quem corre, quando estreia e por que ele só parece um Charger: https://modomaquina.com.br/artigos/dodge-volta-nascar-cup-2027-charger-srt-kaulig-allmendinger"
+      }
+    ]
   }
 ]
