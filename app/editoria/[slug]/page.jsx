@@ -1,10 +1,10 @@
 import { notFound } from 'next/navigation';
 import { casaDaEditoria } from '@/lib/casa';
 import { AdSlot, PostCard } from '@/components/ui';
-import { EDITORIAS, editoria, sortedPosts } from '@/lib/content';
+import { EDITORIAS_ATIVAS, editoria, sortedPosts } from '@/lib/content';
 
 export function generateStaticParams() {
-  return EDITORIAS.map((e) => ({ slug: e.slug }));
+  return EDITORIAS_ATIVAS.map((e) => ({ slug: e.slug }));
 }
 
 export async function generateMetadata({ params }) {
@@ -18,6 +18,7 @@ export default async function Editoria({ params }) {
   const ed = editoria(slug);
   if (!ed) notFound();
   const posts = sortedPosts().filter((p) => p.editoria === slug);
+  if (!posts.length) notFound();
   return (
     <div className="wrap">
       <AdSlot size="leader" promo={casaDaEditoria(slug)} />
@@ -25,11 +26,7 @@ export default async function Editoria({ params }) {
         <span className="kick" style={{ color: ed.color }}>Editoria</span>
         <h1 style={{ fontWeight: 900, fontSize: 'clamp(34px,5vw,60px)', textTransform: 'uppercase', lineHeight: 1, margin: '18px 0 10px' }}>{ed.name}</h1>
         <p style={{ color: 'var(--muted)', fontSize: 19, marginBottom: 30 }}>{ed.desc}</p>
-        {posts.length ? (
-          <div className="grid">{posts.map((p) => <PostCard key={p.slug} post={p} />)}</div>
-        ) : (
-          <p style={{ color: 'var(--dim)' }}>Os primeiros conteúdos desta editoria estão a caminho. Acompanha no Instagram.</p>
-        )}
+        <div className="grid">{posts.map((p) => <PostCard key={p.slug} post={p} />)}</div>
       </section>
     </div>
   );

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { AdSlot, Cover, Meta, PostCard } from '@/components/ui';
 import Newsletter from '@/components/Newsletter';
-import { EDITORIAS, SITE, editoria, sortedPosts } from '@/lib/content';
+import { EDITORIAS_ATIVAS, SITE, editoria, sortedPosts } from '@/lib/content';
 
 export const metadata = { alternates: { canonical: '/' } };
 
@@ -35,7 +35,7 @@ export default function Home() {
       <section className="sec">
         <h2 className="t">Editorias</h2>
         <div className="eds">
-          {EDITORIAS.map((e) => (
+          {EDITORIAS_ATIVAS.map((e) => (
             <Link key={e.slug} href={`/editoria/${e.slug}`} className="ed-tile">
               <i style={{ background: e.color }} />
               <b>{e.name}</b>

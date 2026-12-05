@@ -6,6 +6,8 @@ export const metadata = {
   title: 'Achados Modo Máquina: ofertas de carro no WhatsApp',
   description: 'Entre na comunidade Achados Modo Máquina no WhatsApp e receba ofertas de acessórios, ferramentas e itens pro carro. Links de afiliado identificados.',
   alternates: { canonical: '/achados' },
+  // Página de convite com links de afiliado: fica fora do Google (conteúdo fino pro AdSense).
+  robots: { index: false, follow: true },
 };
 
 export default function Achados() {

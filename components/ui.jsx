@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { EDITORIAS, SITE, editoria, fmtDate } from '@/lib/content';
+import { EDITORIAS_ATIVAS, SITE, editoria, fmtDate } from '@/lib/content';
 import { CASA } from '@/lib/casa';
 
 export function Header() {
@@ -8,7 +8,7 @@ export function Header() {
       <div className="wrap">
         <Link href="/" aria-label="Modo Máquina — início"><LogoInline /></Link>
         <nav className="nav">
-          {EDITORIAS.slice(0, 4).map((e) => (
+          {EDITORIAS_ATIVAS.slice(0, 4).map((e) => (
             <Link key={e.slug} href={`/editoria/${e.slug}`}>{e.name}</Link>
           ))}
         </nav>
@@ -41,7 +41,7 @@ export function Footer() {
           </div>
           <div>
             <h5>Editorias</h5>
-            <ul>{EDITORIAS.map((e) => <li key={e.slug}><Link href={`/editoria/${e.slug}`}>{e.name}</Link></li>)}</ul>
+            <ul>{EDITORIAS_ATIVAS.map((e) => <li key={e.slug}><Link href={`/editoria/${e.slug}`}>{e.name}</Link></li>)}</ul>
           </div>
           <div>
             <h5>Modo Máquina</h5>
