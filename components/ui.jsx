@@ -92,13 +92,13 @@ export function AdSlot({ size = 'leader', promo }) {
 
 // Quadro grande no fim do artigo, com o projeto que mais combina com o assunto.
 export function CasaBox({ promo }) {
-  const c = CASA[promo];
+  const c = typeof promo === 'string' ? CASA[promo] : promo;
   if (!c) return null;
   return (
     <a className="casa-box" href={c.href} target="_blank" rel="noopener sponsored" style={{ '--c': c.cor }}>
       <img src={c.img} alt={c.alt} loading="lazy" />
       <div>
-        <small>PUBLICIDADE · {c.marca}</small>
+        <small>{c.selo || `PUBLICIDADE · ${c.marca}`}</small>
         <h3>{c.titulo}</h3>
         <p>{c.texto}</p>
         <span className="btn">{c.cta}</span>

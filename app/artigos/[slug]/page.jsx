@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Newsletter from '@/components/Newsletter';
 import { notFound } from 'next/navigation';
 import { AdSlot, CasaBox, Meta, PostCard } from '@/components/ui';
-import { casaDoPost } from '@/lib/casa';
+import { CHAMADA_OFICINA, EDITORIAS_OFICINA, casaDoPost } from '@/lib/casa';
 import { POSTS, SITE, editoria, getPost, sortedPosts } from '@/lib/content';
 
 export function generateStaticParams() {
@@ -96,7 +96,7 @@ export default async function Article({ params }) {
               <ul>{post.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener nofollow">{s.label}</a></li>)}</ul>
             </div>
           )}
-          <CasaBox promo={casa[0]} />
+          <CasaBox promo={EDITORIAS_OFICINA.includes(post.editoria) ? CHAMADA_OFICINA : casa[0]} />
           <Newsletter origem={`artigo:${post.slug}`} />
           <div className="share">
             <a className="btn" href={SITE.instagram} target="_blank" rel="noopener">Comentar no Instagram</a>
