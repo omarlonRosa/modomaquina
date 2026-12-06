@@ -1953,5 +1953,25 @@
         "texto": "Top 10, como o Max virou a corrida e o dia dos brasileiros: https://modomaquina.com.br/artigos/gp-abu-dhabi-f1-2026-resultado-verstappen-vence-bortoleto-abandona-camara-15"
       }
     ]
+  },
+  {
+    "id": "2026-12-08-nfse-oficina",
+    "publicar_em": "2026-12-08T12:05:00-03:00",
+    "posts": [
+      {
+        "texto": "Oficina no Simples: desde 1º/11/2026 a nota de serviço sai só pelo Emissor Nacional, mesmo com sistema próprio da prefeitura 🧾\n\nMão de obra vai na NFS-e; peça segue com o ICMS, em nota de mercadoria.\n\nIBS e CBS só entram no Simples em 2027.\n\nJá migrou?",
+        "midias": [
+          "https://modomaquina.com.br/media/carrossel/nfse-oficina/1.jpg",
+          "https://modomaquina.com.br/media/carrossel/nfse-oficina/2.jpg",
+          "https://modomaquina.com.br/media/carrossel/nfse-oficina/3.jpg",
+          "https://modomaquina.com.br/media/carrossel/nfse-oficina/4.jpg",
+          "https://modomaquina.com.br/media/carrossel/nfse-oficina/5.jpg",
+          "https://modomaquina.com.br/media/carrossel/nfse-oficina/6.jpg"
+        ]
+      },
+      {
+        "texto": "Serviço de outubro, MEI, imposto e checklist pra não travar: https://modomaquina.com.br/artigos/nfse-nacional-oficina-simples-mei-emissor-nacional"
+      }
+    ]
   }
 ]

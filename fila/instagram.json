@@ -1491,5 +1491,19 @@
       "https://modomaquina.com.br/media/carrossel/gp-abu-dhabi-corrida/5.jpg",
       "https://modomaquina.com.br/media/carrossel/gp-abu-dhabi-corrida/6.jpg"
     ]
+  },
+  {
+    "id": "2026-12-08-nfse-oficina",
+    "tipo": "CARROSSEL",
+    "publicar_em": "2026-12-08T12:00:00-03:00",
+    "legenda": "Tem oficina no Simples? A nota de serviço mudou de endereço. 🧾\n\n📍 Desde 1º de novembro de 2026, ME e EPP do Simples Nacional emitem a NFS-e só pelo Emissor Nacional (site, app ou sistema integrado), mesmo que a prefeitura tenha sistema próprio. O MEI já usa o emissor nacional desde setembro de 2023.\n\n📅 Serviço feito até 31 de outubro segue no sistema da prefeitura: o que conta é a data de competência.\n\n🔧 Mão de obra paga ISS e vai na NFS-e. Peça fica com o ICMS e sai em nota de mercadoria (Lei Complementar 116, subitem 14.01).\n\n💰 No Simples, o imposto segue no PGDAS-D e no DAS. IBS e CBS só entram no Simples em 1º de janeiro de 2027.\n\nSua oficina já emite pelo nacional? Conta aqui nos comentários!\n\nFontes: Comitê Gestor da NFS-e (gov.br/nfse), Receita Federal, LC 116/2003 (Planalto), InvestNews e Contábeis. Fotos: Shixart1985/Wikimedia Commons (CC BY 2.0).\n\nMatéria completa no link da bio: modomaquina.com.br\n\n#NFSe #NotaFiscal #SimplesNacional #MEI #Oficina #OficinaMecanica #ReformaTributaria #ModoMaquina",
+    "midias": [
+      "https://modomaquina.com.br/media/carrossel/nfse-oficina/1.jpg",
+      "https://modomaquina.com.br/media/carrossel/nfse-oficina/2.jpg",
+      "https://modomaquina.com.br/media/carrossel/nfse-oficina/3.jpg",
+      "https://modomaquina.com.br/media/carrossel/nfse-oficina/4.jpg",
+      "https://modomaquina.com.br/media/carrossel/nfse-oficina/5.jpg",
+      "https://modomaquina.com.br/media/carrossel/nfse-oficina/6.jpg"
+    ]
   }
 ]
