@@ -2283,5 +2283,39 @@
         "texto": "Como renovar e o que muda pra quem tá no Cadastro Positivo: https://modomaquina.com.br/artigos/cnh-vencida-2026-prazo-8-de-janeiro-renovar-sem-multa"
       }
     ]
+  },
+  {
+    "id": "2026-12-24-boreal-latin-ncap",
+    "publicar_em": "2026-12-24T08:05:00-03:00",
+    "posts": [
+      {
+        "texto": "⭐ Renault Boreal: 5 estrelas no Latin NCAP, o primeiro no protocolo novo. Hyundai i20: 4. Os dois feitos no Brasil.\n\nVocê olha o teste de batida antes de comprar?",
+        "midias": [
+          "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/1.jpg",
+          "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/2.jpg",
+          "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/4.jpg"
+        ]
+      },
+      {
+        "texto": "As notas e onde cada um perdeu ponto: https://modomaquina.com.br/artigos/renault-boreal-cinco-estrelas-latin-ncap-hyundai-i20-quatro-estrelas"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-multa-celular-2027",
+    "publicar_em": "2026-12-24T09:05:00-03:00",
+    "posts": [
+      {
+        "texto": "📲 A partir de 1º/1/2027, multa de trânsito passa a ser notificada pelo celular como regra. Depois de 30 dias no sistema, vale como recebida, mesmo sem você abrir.\n\nJá usa o app CNH do Brasil?",
+        "midias": [
+          "https://modomaquina.com.br/media/carrossel/multa-celular-2027/1.jpg",
+          "https://modomaquina.com.br/media/carrossel/multa-celular-2027/2.jpg",
+          "https://modomaquina.com.br/media/carrossel/multa-celular-2027/3.jpg"
+        ]
+      },
+      {
+        "texto": "O que fazer agora e como pedir carta: https://modomaquina.com.br/artigos/multas-de-transito-notificacao-eletronica-celular-2027-sne"
+      }
+    ]
   }
 ]

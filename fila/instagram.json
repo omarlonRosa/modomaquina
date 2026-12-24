@@ -1701,5 +1701,33 @@
       "https://modomaquina.com.br/media/carrossel/cnh-prazo-janeiro/5.jpg",
       "https://modomaquina.com.br/media/carrossel/cnh-prazo-janeiro/6.jpg"
     ]
+  },
+  {
+    "id": "2026-12-24-boreal-latin-ncap",
+    "tipo": "CARROSSEL",
+    "publicar_em": "2026-12-24T08:00:00-03:00",
+    "legenda": "⭐ Renault Boreal tirou 5 estrelas no Latin NCAP: o primeiro carro com nota máxima no protocolo novo, mais rígido. E é feito no Brasil.\n\nNotas: adulto 85,50%, criança 80,27%, pedestres 70,47%, assistência 85,85%. Ressalva: a área dos pés ficou instável na batida frontal.\n\nNa mesma rodada (quarta, 23/12), o Hyundai i20 ficou com 4 estrelas.\n\nVocê olha o teste de batida antes de comprar? 👇\n\nFontes: Latin NCAP (oficial), Quatro Rodas, Motor1 e Autos Segredos. Matéria no link da bio.\n\n#renaultboreal #hyundaii20 #latinncap #seguranca #modomaquina",
+    "midias": [
+      "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/1.jpg",
+      "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/2.jpg",
+      "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/3.jpg",
+      "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/4.jpg",
+      "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/5.jpg",
+      "https://modomaquina.com.br/media/carrossel/boreal-latin-ncap/6.jpg"
+    ]
+  },
+  {
+    "id": "2026-12-24-multa-celular-2027",
+    "tipo": "CARROSSEL",
+    "publicar_em": "2026-12-24T09:00:00-03:00",
+    "legenda": "📲 A partir de 1º de janeiro de 2027, a multa passa a ser notificada pelo celular como regra, no app CNH do Brasil ou no portal da Senatran.\n\nAtenção: depois de 30 dias no sistema, você é considerado notificado, mesmo sem abrir. Aí corre o prazo de defesa.\n\nQuem prefere carta precisa pedir. E quem não usa o app? Segundo o Detran-MG, segue recebendo pelo correio. Confira a sua situação.\n\nMarca quem precisa saber 👇\n\nFontes: Detran-MG, Campo Grande News, Dourados News e Portal Acre. Matéria no link da bio.\n\n#multa #transito #cnh #detran #modomaquina",
+    "midias": [
+      "https://modomaquina.com.br/media/carrossel/multa-celular-2027/1.jpg",
+      "https://modomaquina.com.br/media/carrossel/multa-celular-2027/2.jpg",
+      "https://modomaquina.com.br/media/carrossel/multa-celular-2027/3.jpg",
+      "https://modomaquina.com.br/media/carrossel/multa-celular-2027/4.jpg",
+      "https://modomaquina.com.br/media/carrossel/multa-celular-2027/5.jpg",
+      "https://modomaquina.com.br/media/carrossel/multa-celular-2027/6.jpg"
+    ]
   }
 ]
